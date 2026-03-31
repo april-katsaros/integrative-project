@@ -1,4 +1,5 @@
-ARG NODE_IMAGE_VERSION="22-alpine"
+# https://hub.docker.com/layers/library/node/22-alpine/images/sha256-3a4802e64ab5181c7870d6ddd8c824c2efc42873baae37d1971451668659483b
+ARG NODE_IMAGE_VERSION="22-alpine@sha256:4d64b49e6c891c8fc821007cb1cdc6c0db7773110ac2c34bf2e6960adef62ed3"
 
 # Install dependencies only when needed
 FROM node:${NODE_IMAGE_VERSION} AS deps

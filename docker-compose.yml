@@ -18,7 +18,8 @@ services:
       timeout: 5s
       retries: 5
   db:
-    image: postgres:15-alpine
+    # https://hub.docker.com/layers/library/postgres/15-alpine/images/sha256-d5260755faa5e967902b74b4b9bf9c6ade5c40ed9620b76a675c6bc2ec8160df
+    image: postgres:15-alpine@sha256:fceb6f86328c36f2438fae3b851b0cc57c4a7e69a58c866d9ce24281f2cf0c9c
     environment:
       POSTGRES_DB: umami
       POSTGRES_USER: umami
